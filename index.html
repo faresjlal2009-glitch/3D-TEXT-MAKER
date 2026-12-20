@@ -1,0 +1,21 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101116"><meta name="description" content="3D Text Maker - أنشئ تأثيرات نصية ثلاثية الأبعاد بسهولة"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/favicon.svg"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="stylesheet" href="style.css"><title>3D TEXT MAKER</title></head><body>
+<header><a class="brand" href="#"><img src="assets/logo.svg"><span>3D TEXT <b>MAKER</b></span></a><button id="install" class="hidden">تثبيت التطبيق</button></header>
+<main><section class="hero"><small>TYPE · DEPTH · LIGHT</small><h1>حوّل كلماتك إلى <i>مجسمات بصرية.</i></h1><p>اصنع تأثير نص ثلاثي الأبعاد، تحكم في العمق والألوان والإضاءة، ثم صدّر النتيجة.</p></section>
+<div class="layout"><aside class="panel">
+<div class="head"><h2>محتوى النص</h2><span>01</span></div><label>النص<input id="word" value="CREATE" maxlength="24" dir="auto"></label>
+<label>نوع الخط<select id="font"><option value="Arial, sans-serif">Arial</option><option value="Georgia, serif">Georgia</option><option value="Impact, sans-serif">Impact</option><option value="monospace">Monospace</option><option value="Cairo, sans-serif">Cairo</option></select></label>
+<label>حجم النص <output id="sizeVal">100</output><input id="fontSize" type="range" min="35" max="170" value="100"></label>
+<div class="head section"><h2>المظهر ثلاثي الأبعاد</h2><span>02</span></div>
+<label>عمق المجسم <output id="depthVal">18</output><input id="depth" type="range" min="0" max="50" value="18"></label>
+<label>زاوية العمق <output id="angleVal">45°</output><input id="angle" type="range" min="0" max="360" value="45"></label>
+<label>لون الواجهة<input id="front" type="color" value="#a6e3d2"></label>
+<label>لون العمق<input id="side" type="color" value="#315f58"></label>
+<label>لون الخلفية<input id="back" type="color" value="#171a22"></label>
+<div class="head section"><h2>الإضاءة والحدود</h2><span>03</span></div>
+<label>زاوية الإضاءة <output id="lightVal">-35°</output><input id="light" type="range" min="-180" max="180" value="-35"></label>
+<label>حدود النص <output id="strokeVal">0</output><input id="stroke" type="range" min="0" max="8" value="0"></label>
+<label class="check"><input type="checkbox" id="transparent"> خلفية شفافة عند التصدير</label>
+<div class="actions"><button id="png" class="primary">تحميل PNG</button><button id="svg">تحميل SVG</button></div><button id="reset" class="reset">إعادة الإعدادات</button>
+<p class="note">التأثير ثلاثي الأبعاد هنا مصنوع من طبقات متكررة قابلة للتصدير، وليس نموذجاً ثلاثي الأبعاد قابلاً للدوران.</p></aside>
+<section class="preview"><div class="previewtop"><span><b class="dot"></b> معاينة مباشرة</span><span>LIVE PREVIEW</span></div><div class="canvasbox"><svg id="art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560"></svg></div><div class="previewfoot"><span>3D TYPOGRAPHY STUDIO</span><span id="info">900 × 560</span></div></section></div>
+</main><footer><span>3D TEXT MAKER</span><span>اصنع تأثيرك الخاص</span></footer><script src="app.js"></script><script src="pwa.js"></script></body></html>
